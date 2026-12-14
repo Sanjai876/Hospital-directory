@@ -7,7 +7,7 @@
   justify-content: center;  
 }
 body {
-  background-image: url("ab.jpg");
+  background-image: url("/ab.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment:fixed;
@@ -50,4 +50,3 @@ th { background: #f1f5f9; }
 
 .error { color: #dc2626; margin: 0; }
 .success { color: #16a34a; margin: 0; }
-
